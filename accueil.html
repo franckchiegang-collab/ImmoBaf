@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ImmoBaf - Location à Bafoussam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER + MENU -->
+  <header>
+    <div class="logo">ImmoBaf</div>
+    <nav>
+      <a href="#" class="active">Accueil</a>
+      <a href="compte.html">Mon Compte</a>
+      <a href="#">Mon Panier <span class="panier-count">0</span></a>
+    </nav>
+  </header>
+ 
+  <!-- SECTION HERO -->
+  <section class="hero">
+    <h1>Trouve ton logement à Bafoussam</h1>
+    <p>Chambres, appartements, maisons : location et ventes - Simple et rapide</p>
+    <main>
+    <section aria-labelledby="filtrs-titres">
+            <h2 id="filtres-titre">rechercher un bien</h2>
+            <form action="/recherche" method="get">
+                <fieldset>
+                    <legend><b>TYPES D'OFFRES :</b></legend>
+                    <label><input type="radio" name="type" value="vente">vente</label>
+                    <label><input type="radio" name="type" value="location">location</label>
+                    <label><input type="radio" name="type" value="etudiants">chambre etudiant</label>
+                </fieldset>
+                
+                <label for="prix-max">budget max FCFA</label>
+                <input type="number" id="prix-max" name="prix-max" min="25 000">
+                <button type="submit">rechercher</button>
+            </form>
+        </section>
+  </main>
+  </section>
+
+  <!-- SECTION ANNONCES -->
+  <section class="annonces">
+    <h2>Nos propositions</h2>
+    
+    <div class="cards">
+      <!-- CHAMBRE -->
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200/17252a/ffffff?text=Chambre" alt="Chambre">
+        <h3>Chambre moderne Tamdja</h3>
+        <p class="type">Chambre simple</p>
+        <p class="prix">25 000 FCFA/mois</p>
+        <button class="btn-panier">Ajouter au panier</button>
+      </div>
+
+      <!-- APPARTEMENT -->
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200/2b7a78/ffffff?text=Appartement" alt="Appartement">
+        <h3>Appartement F2 Banengo</h3>
+        <p class="type">2 chambres + salon</p>
+        <p class="prix">65 000 FCFA/mois</p>
+        <button class="btn-panier">Ajouter au panier</button>
+      </div>
+
+      <!-- MAISON -->
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200/3aafa9/ffffff?text=Maison" alt="Maison">
+        <h3>Maison familiale Djeleng</h3>
+        <p class="type">3 chambres + cour</p>
+        <p class="prix">120 000 FCFA/mois</p>
+        <button class="btn-panier">Ajouter au panier</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; <span id="year"></span> ImmoBaf - Location à Bafoussam</p>
+    <p>Contact : 690407878 | Email : franckchiegang@gmail.com</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
